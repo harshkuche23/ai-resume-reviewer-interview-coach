@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useCallback } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Analyzer from './components/Analyzer';
@@ -9,10 +9,22 @@ import Footer from './components/Footer';
 import Toast from './components/Toast';
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState('home');
+  const [activeTab, setActiveTabRaw] = useState('home');
   const [analysisResult, setAnalysisResult] = useState(null);
   const [analyzedFileName, setAnalyzedFileName] = useState('');
   const [toasts, setToasts] = useState([]);
+
+  // Wrapped tab setter: always clears stale analysis state when navigating away
+  const setActiveTab = useCallback((tab) => {
+    // Clear analysis dashboard whenever the user navigates to ANY other tab,
+    // so returning to 'analyzer' later always shows a fresh upload screen.
+    if (tab !== 'analyzer') {
+      setAnalysisResult(null);
+      setAnalyzedFileName('');
+    }
+    setActiveTabRaw(tab);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, []);
 
   const addToast = (type, message) => {
     const id = Date.now() + Math.random().toString(36).substr(2, 9);
@@ -26,19 +38,22 @@ export default function App() {
   const handleAnalysisSuccess = (result, filename) => {
     setAnalysisResult(result);
     setAnalyzedFileName(filename);
-    setActiveTab('analyzer'); // Switch to analyzer tab to view dashboard
+    setActiveTabRaw('analyzer');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleSelectHistoryItem = (item) => {
     setAnalysisResult(item.analysisResult);
     setAnalyzedFileName(item.filename);
-    setActiveTab('analyzer'); // Show dashboard in analyzer tab
+    setActiveTabRaw('analyzer');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
     addToast('success', `Reloaded analysis for ${item.filename}`);
   };
 
   const handleBackToUpload = () => {
     setAnalysisResult(null);
     setAnalyzedFileName('');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   // Dispatch current content view based on activeTab state
