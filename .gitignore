@@ -1,0 +1,40 @@
+# Java Maven ignores
+backend/target/
+backend/*.jar
+backend/*.war
+backend/*.ear
+backend/h2db/
+backend/.project
+backend/.classpath
+backend/.settings/
+backend/.factorypath
+backend/bin/
+
+# Node/Vite ignores
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/.eslintcache
+
+# OS ignores
+.DS_Store
+Thumbs.db
+
+# IDE configurations
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment credentials
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key

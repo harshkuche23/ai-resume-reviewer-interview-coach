@@ -1,0 +1,31 @@
+JOHN DOE
+Senior Java Software Engineer
+Email: john.doe@email.com | Phone: +1-555-019-2834 | GitHub: github.com/johndoe
+
+PROFESSIONAL SUMMARY
+Accomplished Senior Software Engineer with 6+ years of expertise in building enterprise-grade scalable microservises using Java, Spring Boot, and relational database architectures. Strong background in system design, concurrent programming, and SQL optimization. Proven history of reducing API latency and improving query efficiency.
+
+Core Skills:
+- Programming: Java 8, Java 17, Java 21, SQL, HTML, JavaScript
+- Frameworks: spring Boot, Spring MVC, Spring Data JPA, Hibernate, JUnit, Mockito
+- Databases: PostgreSQL, MySQL, H2, Oracle
+- Tools: Git, Maven, JIRA, IntelliJ IDEA
+
+PROFESSIONAL EXPERIENCE
+
+Lead Software Developer | FinTech Solutions Inc.
+Jan 2022 - Present
+- Designed and built a transactional payment processing gateway processing 10k+ requests per minute.
+- Refactored legacy SQL procedures and optimized database indexes, reducing query times by 40%.
+- Lead a team of 4 junior developers, introducing code review guidelines and automated unit test coverage.
+- Implemented optimistic locking mechanisms in Spring Data JPA to prevent concurrency booking anomalies.
+
+Software Engineer | TechLabs Corp
+Jul 2019 - Dec 2021
+- Developed RESTful API endpoints for a user management platform using Java 17 and Spring Boot.
+- Maintained 90%+ JUnit code coverage across all core modules.
+- Integrated third-party authentication services using standard Spring Security.
+- Wrote and optimized complex MySQL database queries.
+
+EDUCATION
+Bachelor of Science in Computer Science | State University (2015 - 2019)
