@@ -3,9 +3,9 @@ Analyze the following resume text and provide a comprehensive feedback assessmen
 
 You must output your response in JSON format.
 The JSON must strictly conform to the following schema:
-{
+{{
   "summary": "A high-level professional summary of the candidate's profile.",
-  "atsScore": 85, // An integer between 0 and 100 based on standard ATS parameters
+  "atsScore": 85,
   "strengths": [
     "List key professional strengths demonstrated in the resume..."
   ],
@@ -28,7 +28,7 @@ The JSON must strictly conform to the following schema:
     "Generate 3-5 advanced technical questions tailored specifically to the technologies, skills, or roles described in this resume."
   ],
   "verdict": "Final overall verdict (e.g., 'Highly Recommended', 'Strong Candidate', 'Needs Improvement')"
-}
+}}
 
 IMPORTANT RULES:
 1. Return ONLY the raw JSON. Do NOT include any introductory or concluding text.
