@@ -40,7 +40,7 @@ spring:
   # Supply the appropriate API key in your environment variables.
   ai:
     openai:
-      api-key: ${OPENAI_API_KEY:}
+      api-key: ${OPENAI_API_KEY:placeholder-key}
       chat:
         options:
           model: gpt-4o-mini
